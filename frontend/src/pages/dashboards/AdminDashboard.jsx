@@ -13,7 +13,7 @@ export default function AdminDashboard({ data }) {
   ];
 
   return (
-    <div className="min-h-screen space-y-5 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 p-4">
+    <div className="space-y-5">
       <DashboardHero
         title="Admin Command Center"
         subtitle="Empowering NGOs. Connecting Communities. Driving Impact."
