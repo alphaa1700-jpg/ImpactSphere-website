@@ -38,7 +38,12 @@ export default function AppLayout() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-100 to-slate-50 text-slate-900 dark:from-slate-950 dark:to-slate-900 dark:text-slate-100">
+    <div
+  className="min-h-screen bg-cover bg-center text-slate-900 dark:text-slate-100"
+  style={{
+    backgroundImage: "url('https://699d37f6f9006b5d32584d52.imgix.net/background/pexels-artempodrez-7232658.jpg')"
+  }}
+>
       <header className="sticky top-0 z-20 border-b border-slate-200/70 bg-white/70 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/70">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
           <Link to="/dashboard" className="inline-flex items-center gap-3">
